@@ -1,4 +1,4 @@
 module.exports = {
-    BOT_TOKEN: "ستاسی د ټیلیګرام بوت ټوکن دلته ولیکئ",
-    OWNER_ID: "ستاسی د ټیلیګرام اړکارن نمبر دلته ولیکئ"
+    BOT_TOKEN: "8062618019:AAGzB1ZplVaPY9eQvKPIXUPX8_Oort6X_YY",
+    OWNER_ID: "8089055081"
 };
