@@ -1,0 +1,10 @@
+{
+  "name": "whatsapp-crash-bot",
+  "version": "1.0.0",
+  "dependencies": {
+    "telegraf": "^4.12.2",
+    "@whiskeysockets/baileys": "^6.5.0",
+    "pino": "^8.15.0",
+    "chalk": "^4.1.2"
+  }
+}
